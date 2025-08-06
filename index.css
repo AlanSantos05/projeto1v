@@ -1,0 +1,25 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+h1 {
+    color: white;
+    background-color: blue;
+}
+
+body {
+    background-color: black;
+}
+
+.box {
+    background-color: aliceblue;
+    width: 450px;
+    height: 70px;
+    font-size: 45px;
+    font-style: italic;
+    color: blue;
+    margin: 50px;
+    padding: 5px;
+}
